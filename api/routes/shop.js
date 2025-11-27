@@ -129,7 +129,7 @@ router.get('/locate/nearest', (req, res, next) => {
     var sourceLng;
     request({
 
-        url: 'https://maps.googleapis.com/maps/api/geocode/json?address=' + sourceAddress + 'Insert your Google API key here. Keep double quotes.',
+        url: 'https://maps.googleapis.com/maps/api/geocode/json?address=' + sourceAddress + 'AIzaSyACcvK4Bmm3P-U39Wvgx_zYo8HrSI3_jEE',
         json: true
     }, (error, response, body) => {
 
